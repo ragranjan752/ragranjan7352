@@ -1,19 +1,11 @@
 # 👋 Hi, I'm Rag Ranjan
 
-\<h3 align="center">Aspiring Java Backend Developer | B.Tech CSE Student\</h3>
+### Aspiring Java Backend Developer | B.Tech CSE Student
 
-\<p align="center">
-&#x20; \<a href="[https://github.com/ragranjan752](https://github.com/ragranjan752)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=ragranjan752&label=Profile%20Views&color=blueviolet&style=for-the-badge](https://komarev.com/ghpvc/?username=ragranjan752\&label=Profile%20Views\&color=blueviolet\&style=for-the-badge)" alt="Profile Views" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/ragranjan752?tab=followers](https://github.com/ragranjan752?tab=followers)">
-&#x20;   \<img src="[https://img.shields.io/github/followers/ragranjan752?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/ragranjan752?label=Followers\&style=for-the-badge\&color=blue)" alt="Followers" />
-&#x20; \</a>
-\</p>
+[![Profile Views](https://komarev.com/ghpvc/?username=ragranjan752&label=Profile%20Views&color=blueviolet&style=for-the-badge)](https://github.com/ragranjan752)
+[![Followers](https://img.shields.io/github/followers/ragranjan752?style=for-the-badge&color=blue&label=Followers)](https://github.com/ragranjan752?tab=followers)
 
-\<p align="center">
-&#x20; \<i>Building, learning, breaking things, and making them better. 🚀\</i>
-\</p>
+> Building, learning, breaking things, and making them better. 🚀
 
 ---
 
@@ -26,69 +18,62 @@
 - 🌱 Exploring Backend Engineering, AI/ML and scalable applications.
 - 🤝 Interested in collaborating on meaningful software projects.
 - 💬 Ask me about Java, DSA, JavaScript and Web Development.
-- 📫 Reach me at: [**r96095320@gmail.com**](mailto\:r96095320@gmail.com)
+- 📫 Reach me: **[Email](mailto:r96095320@gmail.com)**
 
 ---
 
 ## 🚀 Featured Projects
 
-\<table>
-&#x20; \<tr>
-&#x20;   \<td width="50%">
-&#x20;     \<h3 align="center">🌾 Krishi Sarthi\</h3>
-&#x20;     \<p align="center">
-&#x20;       \<a href="[https://github.com/ragranjan752/Kishan-Sharthi](https://github.com/ragranjan752/Kishan-Sharthi)">
-&#x20;         \<img src="[https://img.shields.io/badge/Explore-Repository-blue?style=for-the-badge](https://img.shields.io/badge/Explore-Repository-blue?style=for-the-badge)" />
-&#x20;       \</a>
-&#x20;     \</p>
-&#x20;     \<p align="center">
-&#x20;       An agriculture support platform designed to help farmers access agricultural information, government schemes, AI assistance and crop-related support.
-&#x20;     \</p>
-&#x20;   \</td>
-&#x20;   \<td width="50%">
-&#x20;     \<h3 align="center">☕ Java DSA\</h3>
-&#x20;     \<p align="center">
-&#x20;       \<a href="[https://github.com/ragranjan752/Java-DSA](https://github.com/ragranjan752/Java-DSA)">
-&#x20;         \<img src="[https://img.shields.io/badge/Explore-Repository-orange?style=for-the-badge](https://img.shields.io/badge/Explore-Repository-orange?style=for-the-badge)" />
-&#x20;       \</a>
-&#x20;     \</p>
-&#x20;     \<p align="center">
-&#x20;       Java implementations of Data Structures and Algorithms, focused on learning, problem-solving and improving coding skills.
-&#x20;     \</p>
-&#x20;   \</td>
-&#x20; \</tr>
-\</table>
+| Project | Description | Repository |
+|---|---|---|
+| 🌾 **Krishi Sarthi** | Agriculture support platform with AI assistance and farmer-focused features. | [Explore →](https://github.com/ragranjan752/Kishan-Sharthi) |
+| ☕ **Java DSA** | Java implementations of Data Structures and Algorithms. | [Explore →](https://github.com/ragranjan752/Java-DSA) |
 
 ---
 
 ## 🛠️ Languages and Technologies
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=java,cpp,c,js,html,css,nodejs,express,postgres,supabase,firebase,git,github,postman,vscode&perline=7](https://skillicons.dev/icons?i=java,cpp,c,js,html,css,nodejs,express,postgres,supabase,firebase,git,github,postman,vscode\&perline=7)" alt="Tech Stack" /> \</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 📊 GitHub Analytics
 
-\<p align="center">
-&#x20; \<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
-\</p>
+![GitHub Metrics](./github-metrics.svg)
 
 ---
 
 ## 🔥 Contribution Activity
 
-\<p align="center">   \<img src="./github-activity.svg" alt="GitHub Isometric Contribution Calendar" width="100%" /> \</p>
+![GitHub Contribution Calendar](./github-activity.svg)
 
 ---
 
 ## 🌐 Connect With Me
 
-\<p align="center">   \<a href="[https://www.linkedin.com/in/rag-ranjan-1b055a339](https://www.linkedin.com/in/rag-ranjan-1b055a339)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" alt="LinkedIn" />   \</a>   \<a href="[https://instagram.com/rag\_.ranjan](https://instagram.com/rag_.ranjan)">     \<img src="[https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge\&logo=instagram\&logoColor=white)" alt="Instagram" />   \</a>   \<a href="mailto\:r96095320\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a>   \<a href="[https://github.com/ragranjan752](https://github.com/ragranjan752)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" alt="GitHub" />   \</a> \</p>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ragranjan752)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/rag_.ranjan)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:r96095320@gmail.com)
 
 ---
 
-\<p align="center">
-&#x20; \<b>💡 Learn. Build. Debug. Repeat.\</b>
-&#x20; \<br/>
-&#x20; \<i>Thanks for visiting my profile! ⭐\</i>
-\</p>
+### 💡 Learn. Build. Debug. Repeat.
+
+⭐ Thanks for visiting my profile! 🚀
