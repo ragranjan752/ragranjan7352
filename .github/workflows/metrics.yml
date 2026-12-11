@@ -28,9 +28,9 @@ jobs:
       - name: Generate Contribution Calendar
         uses: lowlighter/metrics@latest
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          filename: github-activity.svg
-          config_timezone: Asia/Kolkata
-          base: ""
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
+        token: ${{ secrets.METRICS_TOKEN }}
+        filename: github-activity.svg
+        config_timezone: Asia/Kolkata
+        base: ""
+        plugin_calendar: yes
+        plugin_calendar_limit: 1
