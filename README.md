@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="./Neon Java Backend Developer Banner.png" width="100%" alt="Rag Ranjan Developer Banner">
+</p>
+
+---
 # 👋 Hi, I'm Rag Ranjan
 
 ### Aspiring Java Backend Developer | B.Tech CSE Student
